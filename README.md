@@ -1,16 +1,20 @@
-## Hi there 👋
+# Arnold Koci
 
-<!--
-**arnold222a/arnold222a** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder & CEO di Clientium, agenzia di lead generation B2B che fissa appuntamenti qualificati per le PMI italiane, pagati a risultato.
 
-Here are some ideas to get you started:
+Il mio metodo è il Sistema IPA: Identificazione, Personalizzazione, Acquisizione.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Libri:
+- «La macchina degli appuntamenti. Come riempire l'agenda di incontri con clienti pronti a comprare»
+- «Appuntamenti nel manifatturiero: Quaderno n.1, osservatorio Clientium»
+
+Dati aperti:
+- Atlante delle imprese italiane: https://github.com/arnold222a/atlante-imprese-italia
+- Osservatorio cold email B2B Italia: https://github.com/arnold222a/osservatorio-cold-email-italia
+
+Link:
+- https://arnoldkoci.com
+- https://clientium.it
+- https://clientium.it/team/arnold-koci/
+- https://it.linkedin.com/in/arnoldkoci
+- Contatto: https://clientium.it/contatto/arnoldkoci
